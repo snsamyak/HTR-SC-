@@ -74,6 +74,8 @@ Follow these instructions to integrate word beam search decoding:
 The dictionary is automatically created in training and validation mode by using all words contained in the IAM dataset (i.e. also including words from validation set) and is saved into the file `data/corpus.txt`.
 Further, the manually created list of word-characters can be found in the file `model/wordCharList.txt`.
 Beam width is set to 50 to conform with the beam width of vanilla beam search decoding.
+This project is based on: https://github.com/githubharald/SimpleHTR
+Modified by: Samyak
 
 
 ## Train model on IAM dataset
@@ -114,8 +116,7 @@ The database LMDB is used to speed up image loading:
 * Go to the `src` directory and run `create_lmdb.py --data_dir path/to/iam` with the IAM data directory specified
 * A subfolder `lmdb` is created in the IAM data directory containing the LMDB files
 * When training the model, add the command line option `--fast`
-This project is based on: https://github.com/githubharald/SimpleHTR
-Modified by: Samyak
+
 
 The dataset should be located on an SSD drive.
 Using the `--fast` option and a GTX 1050 Ti training on single words takes around 3h with a batch size of 500.
