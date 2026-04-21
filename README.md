@@ -114,6 +114,8 @@ The database LMDB is used to speed up image loading:
 * Go to the `src` directory and run `create_lmdb.py --data_dir path/to/iam` with the IAM data directory specified
 * A subfolder `lmdb` is created in the IAM data directory containing the LMDB files
 * When training the model, add the command line option `--fast`
+This project is based on: https://github.com/githubharald/SimpleHTR
+Modified by: Samyak
 
 The dataset should be located on an SSD drive.
 Using the `--fast` option and a GTX 1050 Ti training on single words takes around 3h with a batch size of 500.
@@ -135,5 +137,4 @@ For more details see this [Medium article](https://harald-scheidl.medium.com/232
 
 
 
-This project is based on: https://github.com/githubharald/SimpleHTR
-Modified by: Samyak
+
